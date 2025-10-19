@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+      <UserSecretsId>47a8f33d-3af8-462d-b35e-5631d5eabd90</UserSecretsId>
+      <RootNamespace>MCPServer</RootNamespace>
+  </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.Extensions.AI" Version="9.10.0" />
+      <PackageReference Include="ModelContextProtocol" Version="0.4.0-preview.2" />
+      <PackageReference Include="OllamaSharp" Version="5.4.7" />
+    </ItemGroup>
+
+</Project>
